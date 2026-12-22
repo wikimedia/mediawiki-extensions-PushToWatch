@@ -1,0 +1,15 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"pushtowatch-desc": "صفحے کوں ݙوجھے ورتن آلے دی ݙیکھ بھال فہرست تے دھکیلݨ ݙیندا ہے",
+	"pushtowatch": "ݙیکھݨ کیتے دھکیلو:",
+	"pushtowatch-email-body": "سلام $1، $2 نے تہاکوں $3 ݙیکھݨ دی درخواست کیتی ہے۔ مبارک ہووے! شکریہ، {{SITENAME}} ٹیم",
+	"pushtowatch-email-subject": "ݙیکھ بھال فہرست وچ شامل کرݨ - $1",
+	"pushtowatch-error": "'''$1''' کوں ݙیکھ بھال فہرست وچ شامل کائنی کیتا ونڄ سڳیا",
+	"pushtowatch-followers": "پیروکار: $1",
+	"pushtowatch-no-followers": "کوئی پیروکار کائنی",
+	"right-pushtowatch": "متعلقہ ورتن آلے دی رضامندی دے بغیر صفحے ٻئے ورتن آلیاں دی واچ لسٹ وچ بھیڄو"
+}
